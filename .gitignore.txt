@@ -1,0 +1,21 @@
+# Python virtual environment & cache
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment variables & secrets
+.env
+
+# Large raw datasets & local model weights (keep repo lightweight)
+data/*.csv
+data/*.xlsx
+data/*.parquet
+*.pt
+*.pth
+*.h5
+
+# VS Code / OS files
+.vscode/
+.DS_Store
